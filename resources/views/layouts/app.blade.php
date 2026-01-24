@@ -10,9 +10,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
 
-    {{-- custom css
-    <link rel="stylesheet" href="{{ asset('css/custom.css') }}"> --}}
-    <style>
+    {{-- custom css --}}
+    <link rel="stylesheet" href="{{ asset('css/custom.css') }}">
+    {{-- <style>
         body {
             min-height: 100vh;
             display: flex;
@@ -42,7 +42,7 @@
             padding: 1rem 0;
             margin-top: auto;
         }
-    </style>
+    </style> --}}
 </head>
 
 <body>
@@ -106,8 +106,7 @@
     <!-- Footer -->
     <footer class="text-center">
         <div class="container">
-            <p class="mb-0">&copy; 2026 Toko Sembako Online. Dibuat dengan <i
-                    class="bi bi-heart-fill text-danger"></i></p>
+            <p class="mb-0">&copy; 2026 Toko Sembako Online</p>
         </div>
     </footer>
 
