@@ -18,8 +18,8 @@ class Kategori extends Model
     ];
 
     // relasi one to many
-    // public function produks()
-    // {
-    //     return $this->hasMany(Produk::class, 'kategori_id');
-    // }
+    public function produks()
+    {
+        return $this->hasMany(Produk::class, 'kategori_id');
+    }
 }
